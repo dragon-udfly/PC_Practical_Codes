@@ -25,7 +25,6 @@ int main()
 		if (rank == 1)
 		{
 			int Recv_msg[5];
-			int sum = 0;
 
 			MPI_Recv(&Recv_msg, 5, MPI_INT, 0, 50, MPI_COMM_WORLD, &sta);
 
